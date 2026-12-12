@@ -16,9 +16,9 @@
 <body>
 <p><a href="index.html">← Camera Monitor</a></p>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: December 7, 2026</p>
+<p class="muted">Last updated: December 12, 2026</p>
 
-<p><strong>Camera Monitor has no accounts and no usage statistics, and your video, sound and photos never leave your local network.</strong> From version 1.8 there is one thing that can leave your device: ad measurement. Only if you allow it in the app and also allow tracking when iOS asks, the app tells Kochava that it was installed, so that we can see whether one of our ads led to it — see <a href="#ad-measurement">Ad measurement</a>. Versions up to 1.7 collect, transmit and share nothing at all.</p>
+<p><strong>Camera Monitor has no accounts, and your video, sound and photos never leave your local network.</strong> If you agree on the card the app shows, it sends anonymous usage statistics to Amplitude (from version 1.10) and tells Meta (from version 1.10) — and, only if you also allow tracking when iOS asks, Kochava (from version 1.9) — whether one of our ads led you to install it; see <a href="#statistics">Usage statistics</a> and <a href="#ad-measurement">Ad measurement</a>. You can switch either off at any time with the ⓘ button on the start screen. Versions up to 1.7 collect, transmit and share nothing at all.</p>
 
 <p>Video and audio never leave your local network. The live camera feed is transmitted directly from your camera device to your monitor device over your local Wi-Fi network or a direct peer-to-peer connection. Nothing is sent to any server.</p>
 
@@ -30,14 +30,26 @@
   <li><strong>Microphone</strong> — to record sound for the videos you take in video mode. Asked only when you first switch to video mode.</li>
   <li><strong>Local Network</strong> — to discover and connect your devices to each other.</li>
   <li><strong>Photo Library (add only)</strong> — to save the photos and videos you take.</li>
-  <li><strong>Tracking</strong> (from version 1.8) — asked only if you turned ad measurement on; see below.</li>
+  <li><strong>Tracking</strong> (from version 1.9) — asked only if you turned ad measurement on; see below.</li>
 </ul>
 
 <h2>Connection password</h2>
 <p>An optional connection password can be set on the camera device. It is stored only on that device and is never transmitted over the network — a cryptographic challenge-response handshake is used instead.</p>
 
-<h2 id="ad-measurement">Ad measurement (Kochava) — from version 1.8</h2>
-<p>We advertise Camera Monitor on Facebook, Instagram, TikTok and in Apple Ads. From version 1.8 the app can tell us whether one of those ads led you to install it. This needs two yeses from you: Allow on the question the app shows after its introduction (or the Ad measurement switch under the ⓘ button on the start screen), and Allow when iOS asks whether Camera Monitor may track you. Without both, the measurement code is never started and nothing is sent. People who installed the app before version 1.8 are not asked.</p>
+<h2 id="statistics">Anonymous usage statistics (Amplitude) — from version 1.10</h2>
+<p>The app shows a card asking whether it may send anonymous usage statistics. Statistics are sent only if you agree. You can switch them off at any time with the ⓘ button on the start screen.</p>
+<p>If you agree, the app sends:</p>
+<ul>
+  <li>which features are used — for example, the camera or monitor screen was opened, a camera and a monitor connected, a photo was taken, a video was recorded and roughly how long it was, a filter was chosen — as counts and settings;</li>
+  <li>the app version, the device model, the operating system version, the language and the country chosen in your device’s region settings. The country is not determined from your location or your IP address.</li>
+</ul>
+<p>The statistics do not include your video, sound or photos, camera names, connection passwords or anything else you type.</p>
+<p>The events carry a random identifier created by the app. It is not linked to you, and the statistics never include the advertising identifier. They are not used for tracking or advertising and are not sold.</p>
+<p>The statistics are processed by Amplitude, Inc. (United States) on our behalf and kept for up to one year. They are transferred to the United States under the EU–US Data Privacy Framework or the European Commission’s Standard Contractual Clauses. Amplitude’s privacy notice is at <a href="https://amplitude.com/privacy">amplitude.com/privacy</a>.</p>
+<p>We use these statistics to learn which features are used and where the app can be improved. The legal basis is your consent (Article 6(1)(a) GDPR), which you can withdraw with the ⓘ button on the start screen; switching statistics off stops sending and deletes the random identifier on your device.</p>
+
+<h2 id="ad-measurement">Ad measurement (Kochava) — from version 1.9</h2>
+<p>We advertise Camera Monitor on Facebook, Instagram, TikTok and in Apple Ads. From version 1.9 the app can tell us whether one of those ads led you to install it. Kochava’s part needs two yeses from you: Ad measurement on the card the app shows after its introduction (or the Ad measurement switch under the ⓘ button on the start screen), and Allow when iOS asks whether Camera Monitor may track you. Without both, Kochava’s code is never started and nothing is sent to Kochava. Meta’s part, in the next section, needs only the first. People who installed the app before version 1.9 are not asked about ad measurement; the switch is there for them.</p>
 <p>If you say yes to both, the Kochava software in the app sends to Kochava, Inc.:</p>
 <ul>
   <li>that the app was installed and opened, with your device’s advertising identifier (IDFA), a random install identifier created by Kochava and the Apple Ads attribution result;</li>
@@ -48,6 +60,20 @@
 <p>If the install came from an ad, Kochava tells that ad network (Meta, TikTok or Apple) so it can count the install. Apple calls this tracking, which is why iOS asks you first. The data is not sold.</p>
 <p>Kochava, Inc. (Sandpoint, Idaho, United States) processes this data on our behalf and keeps install records for as long as our Kochava account exists, so that a reinstall is not counted as a new install. The data is transferred to the United States under the EU–US and Swiss–US Data Privacy Framework. Kochava’s privacy information is at <a href="https://www.kochava.com/privacy-policy/">kochava.com/privacy-policy</a>.</p>
 <p>We use this to learn which ads work. The legal basis is your consent (Article 6(1)(a) GDPR). You can withdraw it at any time: switch off Ad measurement under the ⓘ button, which stops the measurement and deletes what it stored on your device, or turn off tracking for Camera Monitor in the iOS Settings app. To have the data Kochava already holds deleted, write to us at the address below.</p>
+
+<h2 id="meta">Ad measurement (Meta) — from version 1.10</h2>
+<p>If you turn on Ad measurement on the card or under the ⓘ button, Camera Monitor also uses Meta’s own software (the Facebook SDK) to tell Meta that the app was installed and opened, so that Meta can count the installs that came from our ads on Facebook and Instagram. This part does not need the tracking permission iOS asks for.</p>
+<p>It sends to Meta:</p>
+<ul>
+  <li>that Camera Monitor was installed and opened, with a random identifier the Meta software creates on your device;</li>
+  <li>your device’s advertising identifier (IDFA) — only if you also allow tracking when iOS asks. Without that permission the events go without it, marked as not to be used for tracking, and Meta counts them only in aggregate (Aggregated Event Measurement);</li>
+  <li>the app’s name and version, and device details: device model, operating system version, language, time zone, screen size, number of processor cores, storage size and free space, and mobile carrier name;</li>
+  <li>your IP address, which Meta uses for measurement and for a general location;</li>
+  <li>if the Meta software itself crashes, a report of that crash.</li>
+</ul>
+<p>It does not send your video, sound, photos, camera names, connection passwords, the screens you open or anything else you do in the app beyond opening it. If you also allowed tracking, Meta may hear of the same install from Kochava too, and counts it once.</p>
+<p>The data is received by Meta Platforms Ireland Limited (Dublin, Ireland) if you are in the EU/EEA, the UK or Switzerland, and by Meta Platforms, Inc. (Menlo Park, California, United States) elsewhere. Meta processes it under its Business Tools Terms, to measure our ads and, as Meta’s own policy describes, to improve its advertising systems. It may be transferred to the United States under the EU–US Data Privacy Framework or the European Commission’s Standard Contractual Clauses, and is kept under Meta’s own retention rules. Meta’s privacy policy is at <a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a>. The data is not sold.</p>
+<p>We use this to learn which ads work. The legal basis is your consent (Article 6(1)(a) GDPR). You can withdraw it at any time by switching off Ad measurement under the ⓘ button: the app then stops sending to Meta and deletes the Meta software’s identifier and unsent events on your device. To have the data Meta already holds deleted, write to us at the address below.</p>
 
 <h2>Contact</h2>
 <p>Camera Monitor is made by Andrew Kozlowskiy. If you have any questions about this policy or want your data deleted, write to <a href="mailto:kozlovskyaid@icloud.com">kozlovskyaid@icloud.com</a>.</p>
